@@ -105,10 +105,10 @@
     </td></tr>
 <tr>
     <td align="center">
-        <a href="https://github.com/parc1vaL">
-            <img src="https://avatars.githubusercontent.com/u/13039772?v=4" width="100;" alt="parc1vaL"/>
+        <a href="https://github.com/patrickschlarmann">
+            <img src="https://avatars.githubusercontent.com/u/13039772?v=4" width="100;" alt="patrickschlarmann"/>
             <br />
-            <sub><b>Parc1vaL</b></sub>
+            <sub><b>Patrick Schlarmann</b></sub>
         </a>
     </td></tr>
 </table>
